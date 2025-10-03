@@ -1,0 +1,147 @@
+body {
+  background-color: #e0f7fa; /* Changed to a soft cyan background */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Added a clean font */
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff; /* Added a white background for content area */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Table styling with subtle borders and hover effects */
+.table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-bottom: 30px;
+}
+
+.table thead th {
+  background-color: #4dd0e1; /* Bright cyan header */
+  color: #fff;
+  font-weight: 600;
+  padding: 12px;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+.table tbody td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: middle;
+}
+
+.table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Button styles with gradient and shadows for a modern look */
+.btn-primary {
+  background: linear-gradient(135deg, #0097a7, #00bcd4);
+  border: none;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #006064, #00838f);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #757575, #9e9e9e);
+  border: none;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #616161, #757575);
+  transform: translateY(-2px);
+}
+
+.btn-info {
+  background: linear-gradient(135deg, #17a2b8, #20c4dd);
+  border: none;
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-info:hover {
+  background: linear-gradient(135deg, #138496, #159da4);
+  transform: translateY(-2px);
+}
+
+/* Form input styling with rounded borders and subtle shadow */
+.form-control {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-control:focus {
+  border-color: #0097a7;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.2), 0 0 8px rgba(0, 150, 136, 0.3);
+  outline: none;
+}
+
+/* Additional styling for headings and layout */
+h3, h4 {
+  color: #006064; /* Deep cyan for headings */
+  margin-bottom: 20px;
+}
+
+h4 {
+  text-align: center;
+  margin-top: 40px;
+  font-weight: 600;
+}
+
+/* Additional spacing and layout adjustments */
+.margin-top-20 {
+  margin-top: 20px;
+}
+
+.margin-bottom-30 {
+  margin-bottom: 30px;
+}
+
+/* Add some styling to the chart container for better presentation */
+.chart-container {
+  margin-top: 50px;
+  padding: 20px;
+  background-color: #f0f8f8; /* Light cyan background for charts */
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Responsive adjustments for small screens */
+@media(max-width: 768px) {
+  .flex-row {
+    flex-direction: column;
+  }
+  .chart-box {
+    width: 100% !important;
+    margin-bottom: 20px;
+  }
+}
